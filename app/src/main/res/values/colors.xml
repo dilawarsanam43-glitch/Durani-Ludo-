@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Neon Palette -->
+    <color name="neon_blue">#00D9FF</color>
+    <color name="neon_purple">#B026FF</color>
+    <color name="neon_pink">#FF2D9E</color>
+    <color name="deep_black">#0A0A12</color>
+    <color name="space_black">#12121F</color>
+    <color name="error_red">#FF5470</color>
+    <color name="success_green">#3CE7B2</color>
+</resources>

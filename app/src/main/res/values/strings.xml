@@ -1,0 +1,14 @@
+<resources>
+    <string name="app_name">Durani AI π</string>
+    <string name="app_tagline">Your Intelligent AI Assistant for Smart Social Media Management.</string>
+
+    <!-- Default Facebook App configuration placeholders -->
+    <string name="facebook_app_id" translatable="false">1092837482</string>
+    <string name="facebook_client_token" translatable="false">8a9b0c1d2e3f4g5h6i7j8k9l0m</string>
+    <string name="fb_login_protocol_scheme" translatable="false">fb1092837482</string>
+
+    <string name="login_title">Welcome to Durani AI π</string>
+    <string name="login_subtitle">Manage your Facebook Pages with AI — securely, and on your terms.</string>
+    <string name="connect_facebook">Connect Facebook</string>
+    <string name="profile_limitation_notice">Facebook does not allow automated posting to personal profiles via API. Profile connection is limited to read-only insights where Meta permits; Page publishing is fully supported.</string>
+</resources>

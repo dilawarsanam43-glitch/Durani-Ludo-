@@ -1,0 +1,42 @@
+# Gradle files
+.gradle/
+build/
+*.apk
+*.aab
+*.aar
+
+# Android Studio
+.idea/
+*.iml
+*.iws
+*.ipr
+.DS_Store
+local.properties
+
+# Firebase/Secrets (NEVER commit secrets, keep dummy template)
+*.keystore
+*.jks
+
+# Environment
+.env
+.env.local
+
+# Generated
+gen/
+out/
+
+# Misc
+*.zip
+*.log
+*.swp
+*.swo
+*~
+.classpath
+.project
+.settings/
+*.sublime-workspace
+*.sublime-project
+
+# OS
+.DS_Store
+Thumbs.db

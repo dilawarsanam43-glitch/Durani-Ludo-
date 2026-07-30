@@ -1,0 +1,6 @@
+{
+  "name": "Durani AI π",
+  "description": "An AI-powered Android application for creating, scheduling, and managing social media content.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

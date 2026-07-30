@@ -1,0 +1,8 @@
+# SDK Locations
+sdk.dir=/Users/YOUR_USERNAME/Library/Android/sdk
+# On Windows: C:\\Users\\YOUR_USERNAME\\AppData\\Local\\Android\\Sdk
+# On Linux: /home/YOUR_USERNAME/Android/Sdk
+
+# Facebook credentials (optional, for Gradle build variants)
+# facebook.app_id=YOUR_FACEBOOK_APP_ID
+# facebook.client_token=YOUR_FACEBOOK_CLIENT_TOKEN
